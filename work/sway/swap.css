@@ -1,0 +1,4 @@
+.swaps .pair-pick .stone{outline:.77rem solid var(--mark);outline-offset:-1rem}
+.swaps .pair-pick{cursor:default}
+.swaps .tile.caught .stone{opacity:.68}
+.swaps .tile.caught .stone:after{width:25%;height:25%}
